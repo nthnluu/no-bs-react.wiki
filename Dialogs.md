@@ -26,7 +26,7 @@ If a `title` is required:
 ### Usage
 You can present an `AlertDialog` to the user by using the `openAlertDialog` function provided by `useDialog()`. To properly present the dialog, you must call this function with an [`AlertDialogConfig`](https://github.com/nthnluu/no-bs-react/blob/19bb13e867190ecfad1af4cc1bcaa35d2e794d1a/src/util/hooks/useDialog.tsx#L9) object:
 
-#### Example:
+**Example:**
 ```typescript=
 interface File {
     id: number;

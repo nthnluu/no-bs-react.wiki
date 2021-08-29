@@ -2,7 +2,12 @@
 Dialogs inform users about a task and can contain critical information, require decisions, or involve multiple tasks.
 
 ## Presenting a dialog using the `useDialog()` hook
-TODO
+The `useDialog()` hook allows you to imperatively present dialogs to users from any component within your app. The hook provides functions that you can call with the respective configuration object to display a customized dialog to the user.
+
+```typescript=
+const {openAlertDialog} = useDialog();
+```
+
 
 ## Alerts
 ### Overview

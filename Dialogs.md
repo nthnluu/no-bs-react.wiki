@@ -1,4 +1,4 @@
-# Dialogs
+## Overview
 Dialogs inform users about a task and can contain critical information, require decisions, or involve multiple tasks.
 
 ## Presenting a dialog using the `useDialog()` hook

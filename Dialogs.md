@@ -9,7 +9,7 @@ const {openAlertDialog} = useDialog();
 ```
 
 
-## Alerts
+## `AlertDialog`
 ### Overview
 Alerts are dialogs that inform the user about a situation requiring acknowledgment. 
 

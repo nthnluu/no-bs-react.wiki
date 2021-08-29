@@ -34,7 +34,7 @@ function AlertDialogExample() {
     const {openAlertDialog} = useDialog();
     
     function deleteFile(file: File) {
-        console.log(`Deleted ${file.fileName}`)
+        console.log(`Deleted ${file.fileName}`);
     }
     
     function openDialog(file: File) {
